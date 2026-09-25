@@ -1,0 +1,120 @@
+.agenda-page {
+  min-height: 100vh;
+  background: #f8f5f2;
+  padding: 30px;
+  color: #3d302c;
+}
+
+.agenda-header {
+  margin-bottom: 28px;
+}
+
+.agenda-header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+  color: #3d302c;
+}
+
+.agenda-header p {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: #8b7770;
+}
+
+.agenda-content {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 900px;
+}
+
+.agenda-placeholder {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 50px 20px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(80, 50, 40, 0.06);
+}
+
+.agenda-placeholder span {
+  font-size: 40px;
+}
+
+.agenda-placeholder h2 {
+  margin: 15px 0 8px;
+  color: #3d302c;
+  font-size: 20px;
+}
+
+.agenda-placeholder p {
+  margin: 0;
+  color: #9b8982;
+  font-size: 14px;
+}
+
+.agenda-appointment {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 18px 20px;
+  box-shadow: 0 4px 20px rgba(80, 50, 40, 0.06);
+}
+
+.agenda-appointment > strong {
+  min-width: 55px;
+  font-size: 17px;
+  font-weight: 600;
+  color: #5b4741;
+}
+
+.agenda-appointment > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.agenda-appointment h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #3d302c;
+}
+
+.agenda-appointment p {
+  margin: 0;
+  font-size: 13px;
+  color: #8b7770;
+}
+
+.agenda-appointment span {
+  width: fit-content;
+  padding: 4px 9px;
+  border-radius: 20px;
+  background: #f8e8ed;
+  color: #8d5d6d;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+@media (max-width: 600px) {
+  .agenda-page {
+    padding: 20px 16px;
+  }
+
+  .agenda-header h1 {
+    font-size: 24px;
+  }
+
+  .agenda-appointment {
+    gap: 14px;
+    padding: 16px;
+  }
+
+  .agenda-appointment > strong {
+    min-width: 48px;
+    font-size: 15px;
+  }
+}

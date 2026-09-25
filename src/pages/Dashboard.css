@@ -1,0 +1,402 @@
+.dashboard-page {
+  min-height: 100vh;
+  background: #f8f1ed;
+  color: #3f302c;
+  font-family: Arial, sans-serif;
+  position: relative;
+  padding-bottom: 90px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.dashboard-header {
+  height: 64px;
+  background: #fffaf7;
+  border-bottom: 1px solid #eadfd9;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.menu-button {
+  border: none;
+  background: transparent;
+  color: #5b4842;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.header-logo {
+  font-family: Georgia, serif;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+}
+
+.header-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #ead5cc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+}
+
+
+/* =========================
+   CONTENT
+========================= */
+
+.dashboard-content {
+  width: min(100% - 40px, 900px);
+  margin: 0 auto;
+  padding: 28px 0 35px;
+}
+
+.dashboard-greeting {
+  margin-bottom: 22px;
+}
+
+.dashboard-greeting h1 {
+  margin: 0 0 5px;
+  font-family: Georgia, serif;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.dashboard-greeting p {
+  margin: 0;
+  color: #8b7770;
+  font-size: 13px;
+}
+
+
+/* =========================
+   STATISTICS
+========================= */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.stat-card {
+  min-height: 90px;
+  background: #fffaf7;
+  border: 1px solid #eadfd9;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+.stat-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #f7e5df;
+  color: #c98079;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  flex-shrink: 0;
+}
+
+.stat-icon.heart {
+  font-size: 22px;
+}
+
+.stat-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.stat-info strong {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.stat-info span {
+  color: #8b7770;
+  font-size: 12px;
+  line-height: 1.3;
+}
+
+
+/* =========================
+   NEXT APPOINTMENT
+========================= */
+
+.next-appointment {
+  margin-top: 24px;
+  background: #fffaf7;
+  border: 1px solid #eadfd9;
+  border-radius: 9px;
+  padding: 16px;
+}
+
+.section-title h2 {
+  margin: 0 0 13px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.7px;
+  color: #6e5b54;
+}
+
+.appointment-card {
+  min-height: 65px;
+  background: #fff;
+  border: 1px solid #eee3de;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 13px;
+  box-sizing: border-box;
+}
+
+.appointment-time {
+  min-width: 48px;
+}
+
+.appointment-time strong {
+  font-family: Georgia, serif;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.appointment-client {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.client-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #ead5cc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.appointment-client > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.appointment-client strong {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.client-details {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.badge {
+  border-radius: 20px;
+  padding: 3px 7px;
+  font-size: 9px;
+}
+
+.badge.bride {
+  background: #f7e1dc;
+  color: #b86f68;
+}
+
+.service {
+  color: #8b7770;
+  font-size: 10px;
+}
+
+.status {
+  border-radius: 20px;
+  padding: 5px 9px;
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.status.confirmed {
+  background: #e7f3e7;
+  color: #4e8b59;
+}
+
+
+/* =========================
+   ACTIONS
+========================= */
+
+.dashboard-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.dashboard-actions button {
+  height: 42px;
+  border-radius: 22px;
+  padding: 0 20px;
+  font-size: 12px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.primary-action {
+  flex: 1;
+  border: none;
+  background: #d98f89;
+  color: white;
+}
+
+.primary-action span {
+  font-size: 17px;
+  margin-right: 4px;
+}
+
+.secondary-action {
+  border: 1px solid #d9c4bc;
+  background: #fffaf7;
+  color: #604d46;
+}
+
+
+/* =========================
+   BOTTOM NAVIGATION
+========================= */
+
+.bottom-navigation {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 70px;
+  background: rgba(255, 250, 247, 0.98);
+  border-top: 1px solid #eadfd9;
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  z-index: 10;
+}
+
+.nav-item {
+  width: 70px;
+  border: none;
+  background: transparent;
+  color: #8b7770;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.nav-item span {
+  font-size: 19px;
+}
+
+.nav-item small {
+  font-size: 10px;
+}
+
+.nav-item.active {
+  color: #b96f68;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 700px) {
+
+  .dashboard-header {
+    padding: 0 16px;
+  }
+
+  .dashboard-content {
+    width: calc(100% - 28px);
+    padding-top: 22px;
+  }
+
+  .dashboard-greeting h1 {
+    font-size: 25px;
+  }
+
+  .stats-grid {
+    gap: 9px;
+  }
+
+  .stat-card {
+    min-height: 82px;
+    padding: 11px;
+    gap: 10px;
+  }
+
+  .stat-icon {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+  }
+
+  .stat-info strong {
+    font-size: 19px;
+  }
+
+  .stat-info span {
+    font-size: 10px;
+  }
+
+  .appointment-card {
+    gap: 9px;
+    padding: 9px;
+  }
+
+  .appointment-time {
+    min-width: 42px;
+  }
+
+  .appointment-client strong {
+    font-size: 12px;
+  }
+
+  .dashboard-actions {
+    flex-direction: column;
+  }
+
+  .dashboard-actions button {
+    width: 100%;
+  }
+
+  .bottom-navigation {
+    gap: 15px;
+    justify-content: space-around;
+  }
+
+  .nav-item {
+    width: 60px;
+  }
+}

@@ -1,0 +1,143 @@
+.edit-appointment-page {
+  min-height: 100vh;
+  background: #f8f5f2;
+  padding: 30px;
+  color: #3d302c;
+}
+
+.edit-appointment-header {
+  margin-bottom: 28px;
+}
+
+.edit-appointment-header button {
+  border: none;
+  background: transparent;
+  padding: 0;
+  color: #8d6d68;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.edit-appointment-header h1 {
+  margin: 25px 0 5px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.edit-appointment-header p {
+  margin: 0;
+  color: #8b7770;
+}
+
+.edit-appointment-form,
+.edit-appointment-card {
+  max-width: 650px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 4px 20px rgba(80, 50, 40, 0.06);
+}
+
+.edit-appointment-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.edit-appointment-form label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #5b4741;
+}
+
+.edit-appointment-form input,
+.edit-appointment-form select,
+.edit-appointment-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #eaded9;
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: #fff;
+  color: #3d302c;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+}
+
+.edit-appointment-form input:focus,
+.edit-appointment-form select:focus,
+.edit-appointment-form textarea:focus {
+  border-color: #c99da9;
+}
+
+.edit-appointment-form textarea {
+  resize: vertical;
+}
+
+.edit-appointment-form .form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.category-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.category-options button {
+  border: 1px solid #eaded9;
+  background: #ffffff;
+  color: #5b4741;
+  border-radius: 12px;
+  padding: 12px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.category-options button.active {
+  background: #f8e8ed;
+  border-color: #c99da9;
+  color: #8d5d6d;
+}
+
+.save-edit-button {
+  width: 100%;
+  border: none;
+  border-radius: 13px;
+  padding: 14px;
+  background: #5b4741;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.save-edit-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .edit-appointment-page {
+    padding: 20px 16px;
+  }
+
+  .edit-appointment-form,
+  .edit-appointment-card {
+    padding: 20px;
+  }
+
+  .edit-appointment-form .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .edit-appointment-header h1 {
+    font-size: 24px;
+  }
+}

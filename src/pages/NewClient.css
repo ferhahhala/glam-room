@@ -1,0 +1,101 @@
+.new-client-page {
+  min-height: 100vh;
+  background: #f8f5f2;
+  padding: 30px;
+  color: #3d302c;
+}
+
+.new-client-header {
+  margin-bottom: 28px;
+}
+
+.new-client-header button {
+  border: none;
+  background: transparent;
+  padding: 0;
+  color: #8d6d68;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.new-client-header h1 {
+  margin: 25px 0 5px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.new-client-header p {
+  margin: 0;
+  color: #8b7770;
+}
+
+.new-client-form {
+  max-width: 650px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 4px 20px rgba(80, 50, 40, 0.06);
+}
+
+.new-client-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.new-client-form label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #5b4741;
+}
+
+.new-client-form input,
+.new-client-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #eaded9;
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: #fff;
+  color: #3d302c;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+}
+
+.new-client-form input:focus,
+.new-client-form textarea:focus {
+  border-color: #c99da9;
+}
+
+.new-client-form textarea {
+  resize: vertical;
+}
+
+.save-client-button {
+  width: 100%;
+  border: none;
+  border-radius: 13px;
+  padding: 14px;
+  background: #5b4741;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .new-client-page {
+    padding: 20px 16px;
+  }
+
+  .new-client-form {
+    padding: 20px;
+  }
+
+  .new-client-header h1 {
+    font-size: 24px;
+  }
+}

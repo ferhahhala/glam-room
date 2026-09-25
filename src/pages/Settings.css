@@ -1,0 +1,122 @@
+.settings-page {
+  min-height: 100vh;
+  background: #f8f5f2;
+  padding: 30px;
+  color: #3d302c;
+}
+
+.settings-header {
+  margin-bottom: 28px;
+}
+
+.settings-header button {
+  border: none;
+  background: transparent;
+  padding: 0;
+  color: #8d6d68;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.settings-header h1 {
+  margin: 25px 0 5px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.settings-header p {
+  margin: 0;
+  color: #8b7770;
+}
+
+.settings-card {
+  max-width: 650px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 4px 20px rgba(80, 50, 40, 0.06);
+}
+
+.settings-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.settings-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #5b4741;
+}
+
+.settings-group input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #eaded9;
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: #fff;
+  color: #3d302c;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+}
+
+.settings-group input:focus {
+  border-color: #c99da9;
+}
+
+.save-settings-button {
+  width: 100%;
+  border: none;
+  border-radius: 13px;
+  padding: 14px;
+  background: #5b4741;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.save-settings-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.logout-section {
+  max-width: 650px;
+  margin-top: 15px;
+}
+
+.logout-button {
+  width: 100%;
+  border: 1px solid #ead4d8;
+  border-radius: 13px;
+  padding: 14px;
+  background: #fff7f8;
+  color: #a05f6d;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.logout-button:hover {
+  background: #fbecef;
+}
+
+@media (max-width: 600px) {
+  .settings-page {
+    padding: 20px 16px;
+  }
+
+  .settings-card {
+    padding: 20px;
+  }
+
+  .settings-header h1 {
+    font-size: 24px;
+  }
+}
